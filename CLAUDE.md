@@ -28,6 +28,37 @@ No build step, no server, no dependencies — it just works.
 
 ---
 
+## Git Workflow
+
+**Always push to GitHub as we develop.** After each meaningful change:
+
+1. Test the change in the browser to ensure it works
+2. Commit with a clear message: `git commit -m "Clear description of what changed"`
+3. Push to GitHub: `git push`
+
+### Commit Message Format
+
+Use imperative style, one line, focused on what changed:
+
+- ✅ `Add enemy bullet system` (what you added)
+- ✅ `Fix collision detection for weaver enemies` (what you fixed)
+- ✅ `Increase wave 1 spawn rate` (what you changed)
+- ✅ `Add sound effects for shooting` (what you added)
+
+If more detail is needed, add it in the commit body:
+```
+git commit -m "Add enemy bullet system
+
+- Enemies fire projectiles starting at wave 3
+- Enemy bullets move left at 300 px/s
+- Collision detection with player implemented
+- Player invincibility frame applies to both bullets and enemies"
+```
+
+**Why:** Clean history means we can easily see what was done when, revert changes if needed, and never lose work. Each commit is a checkpoint.
+
+---
+
 ## File Structure
 
 ```
@@ -170,3 +201,11 @@ After any change, verify:
 - **AABB collision**: Fast and sufficient for retro-style gameplay; pixel-perfect not needed
 - **localStorage for high score**: Persists across page refreshes within the same browser
 - **Pixel art via rects**: Simple shapes with solid colors match the retro aesthetic; no sprites needed
+
+---
+
+## Repository
+
+**GitHub**: https://github.com/billbowas/Sunset-Shooter-Practice
+
+All work is tracked here. Push changes regularly with clean commit messages so we maintain a clear history of what was built and when.
